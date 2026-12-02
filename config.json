@@ -1,0 +1,14 @@
+{
+  "title": "Red Yarn Reader",
+  "description": "Read a screenplay or embed it on your own site.",
+  "scripts": [
+    {
+      "id": "hamlet",
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "description": "The complete play in five acts, from the Standard Ebooks edition.",
+      "file": "scripts/hamlet.fountain",
+      "language": "en"
+    }
+  ]
+}

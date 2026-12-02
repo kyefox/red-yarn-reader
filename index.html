@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'; form-action 'none'"
+    />
+    <title>Red Yarn Reader</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="reader.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-text="skip">Skip to content</a>
+    <header>
+      <a id="brand" href="./">Red Yarn Reader</a>
+      <nav data-label="tools" aria-label="Reader tools">
+        <button id="theme" type="button">Theme: system</button
+        ><button id="embed" type="button" hidden data-text="embed">Embed</button
+        ><button id="print" type="button" hidden data-text="print">
+          Print
+        </button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <p id="status" role="status" data-text="loading">Loading…</p>
+      <section id="catalogue" hidden>
+        <h1 id="portfolio-title"></h1>
+        <p id="intro"></p>
+        <div id="scripts" class="catalogue"></div>
+      </section>
+      <section id="embed-panel" hidden>
+        <h2 data-text="embedHeading">Embed this script</h2>
+        <p data-text="embedHelp">
+          Paste this HTML into a blog post or website.
+        </p>
+        <textarea
+          id="embed-code"
+          readonly
+          rows="5"
+          data-label="embedCode"
+          aria-label="HTML embed code"
+        ></textarea
+        ><button id="copy" type="button" data-text="copy">Copy HTML</button
+        ><button id="close" type="button" data-text="close">Close</button>
+        <p id="copy-status" role="status"></p>
+      </section>
+      <section id="reading" hidden>
+        <div class="reading-controls">
+          <a id="back" href="./" data-text="back">All scripts</a
+          ><a
+            id="full"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+            data-text="full"
+            >Open full reader ↗</a
+          ><label id="scene-control" hidden
+            ><span data-text="jump">Jump to scene</span>
+            <select id="scenes">
+              <option value="" data-text="choose">Choose a scene</option>
+            </select></label
+          >
+        </div>
+        <article
+          id="screenplay"
+          data-label="screenplay"
+          aria-label="Screenplay"
+        ></article>
+      </section>
+    </main>
+    <footer>
+      <a href="https://github.com/kyefox/red-yarn-reader" data-text="footer">Powered by Red Yarn Reader</a>
+      · <a href="https://clubhouse.kyefox.com/">Patreon</a>
+      · <a href="https://bsky.app/profile/kyefox.com">Bluesky</a>
+    </footer>
+  </body>
+</html>
